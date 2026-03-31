@@ -1,0 +1,236 @@
+/* Import font modern */
+@import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap');
+
+/* Reset & variabel */
+:root {
+    --primary: #2563eb;
+    --primary-dark: #1d4ed8;
+    --secondary: #64748b;
+    --bg-page: #f1f5f9;
+    --bg-white: #c8e4fc;
+    --text-dark: #000000;      /* diubah jadi hitam pekat */
+    --text-muted: #000000;     /* diubah jadi hitam */
+    --border: #dceeed;
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+    --radius: 16px;
+    --radius-md: 12px;
+    --radius-sm: 8px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #8ccae7 0%, #507cb6 100%);
+    color: var(--text-dark);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 2rem 1rem;
+}
+
+/* Container utama */
+.container {
+    width: 100%;
+    max-width: 1280px;
+    background: var(--bg-white);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-lg);
+    padding: 2rem;
+    transition: all 0.2s ease;
+}
+
+/* Heading utama */
+.container h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    background: linear-gradient(120deg, #1e293b, #2563eb);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    letter-spacing: -0.02em;
+}
+
+/* Navigasi modern */
+.nav {
+    margin: 1.5rem 0;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    padding: 0.75rem 0;
+}
+
+.nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.nav ul li a {
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.6rem 1.4rem;
+    border-radius: 40px;
+    background-color: #f1f5f9;
+    color: #000000; /* hitam */
+    transition: all 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+}
+
+.nav ul li a:hover {
+    background-color: var(--primary);
+    color: rgb(255, 255, 255); /* saat hover tetap putih agar kontras */
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+/* Subheading */
+h3 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin: 1.5rem 0 1rem 0;
+    color: #000000; /* hitam */
+    letter-spacing: -0.01em;
+    border-left: 4px solid var(--primary);
+    padding-left: 1rem;
+}
+
+/* Form styling modern */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1.25rem;
+}
+
+label {
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+    color: #000000; /* hitam */
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+input, select {
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    font-size: 0.95rem;
+    font-family: 'Inter', monospace;
+    transition: all 0.2s;
+    background-color: #fafcff;
+    color: #000000; /* hitam */
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* Tombol modern */
+.tombol {
+    background: var(--primary);
+    color: white;
+    padding: 0.6rem 1.2rem;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: all 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+}
+
+.tombol:hover {
+    background: var(--primary-dark);
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-md);
+}
+
+/* Tabel data modern */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-top: 1.5rem;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+}
+
+thead {
+    background: #2563eb;
+    color: rgb(238, 238, 245); /* header tabel tetap putih agar terbaca */
+}
+
+th {
+    padding: 1rem 1rem;
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: white;
+}
+
+td {
+    padding: 1rem;
+    border-bottom: 1px solid var(--border);
+    background-color: white;
+    font-size: 0.9rem;
+    color: #000000; /* hitam */
+}
+
+tbody tr:hover td {
+    background-color: #f8fafc;
+}
+
+/* Footer */
+.footer {
+    margin-top: 2rem;
+    border-top: 1px solid var(--border);
+    padding: 1.2rem;
+    text-align: center;
+    font-size: 0.7rem;
+    color: #000000; /* hitam */
+    font-style: normal;
+    letter-spacing: 0.3px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        padding: 1.2rem;
+    }
+    .nav ul {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.5rem;
+    }
+    .nav ul li a {
+        justify-content: center;
+    }
+    th, td {
+        padding: 0.7rem;
+        font-size: 0.8rem;
+    }
+    .container h1 {
+        font-size: 1.4rem;
+    }
+}
